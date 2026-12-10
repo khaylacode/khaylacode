@@ -6,8 +6,8 @@ Beyond this, I also like to dabble in foreign language study. (I am not being hu
 I'm studying everything slowly, but surely, as a hobby.
 
 ### Active Project Boards
-**[PreCollege Math(https://github.com/users/khaylacode/projects/1)** - Tracking milestones and tasks related to OSSU's Precollege Math Curriculum, with some of my own additions
-**[Computer Science Curriculum Kanban Board (https://github.com/users/khaylacode/projects/2/views/1)** - Tracking tasks related to OSSU's Computer Science Curriculum, also with some of my own additions
+* **[PreCollege Math(https://github.com/users/khaylacode/projects/1)** - Tracking milestones and tasks related to OSSU's Precollege Math Curriculum, with some of my own additions
+* **[Computer Science Curriculum Kanban Board (https://github.com/users/khaylacode/projects/2/views/1)** - Tracking tasks related to OSSU's Computer Science Curriculum, also with some of my own additions
 
 *"Study hard what interests you the most in the most undisciplined, irreverent and original manner possible."*
 — Richard Feynman
