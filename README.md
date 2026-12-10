@@ -10,11 +10,11 @@ I'm studying everything slowly, but surely, as a hobby.
 * **[Computer Science Curriculum Kanban Board (https://github.com/users/khaylacode/projects/2/views/1)** - Tracking tasks related to OSSU's Computer Science Curriculum, also with some of my own additions
 
 . . . . . 
-*"Study hard what interests you the most in the most undisciplined, irreverent and original manner possible."*
+* *"Study hard what interests you the most in the most undisciplined, irreverent and original manner possible."*
 — Richard Feynman
 
-*“Self-education is, I firmly believe, the only kind of education there is.”*
+* *“Self-education is, I firmly believe, the only kind of education there is.”*
 ― Isaac Asimov
 
-*“I was bold in the pursuit of knowledge, never fearing to follow truth and reason to whatever results they led.”*
+* *“I was bold in the pursuit of knowledge, never fearing to follow truth and reason to whatever results they led.”*
 ― Thomas Jefferson
